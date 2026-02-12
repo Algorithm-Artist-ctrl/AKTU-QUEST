@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #13ec5b;
+  --color-background-light: #f6f8f6;
+  --color-background-dark: #102216;
+  --color-accent-purple: #7c3aed;
+  --color-login-primary: #0D59F2;
+
+  --font-display: "Lexend", sans-serif;
+
+  --radius: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+}
+
+@layer base {
+  body {
+    font-family: "Lexend", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(16, 34, 22, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(19, 236, 91, 0.1);
+  }
+
+  .glass-panel-blue {
+    background: rgba(16, 22, 34, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(13, 89, 242, 0.2);
+  }
+
+  .glow-hover:hover {
+    box-shadow: 0 0 20px rgba(19, 236, 91, 0.4);
+  }
+
+  .glow-primary {
+    box-shadow: 0 0 15px rgba(19, 236, 91, 0.3);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 8px rgba(19, 236, 91, 0.5);
+  }
+
+  .text-neon {
+    text-shadow: 0 0 10px rgba(19, 236, 91, 0.5);
+  }
+
+  .glow-effect {
+    box-shadow: 0 4px 20px rgba(13, 89, 242, 0.4);
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(19, 236, 91, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(19, 236, 91, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .grid-bg-blue {
+    background-image:
+      linear-gradient(to right, rgba(13, 89, 242, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(13, 89, 242, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .skill-node {
+    box-shadow: 0 0 20px rgba(13, 89, 242, 0.3);
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .stat-counter {
+    animation: countUp 1s ease-out forwards;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+
+  @keyframes countUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}

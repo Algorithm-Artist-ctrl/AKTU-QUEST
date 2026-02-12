@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Study Quest | AKTU Gamified Learning</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; }
+        .glow-primary { box-shadow: 0 0 15px rgba(19, 236, 91, 0.3); }
+        .glow-text { text-shadow: 0 0 8px rgba(19, 236, 91, 0.5); }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: rgba(19, 236, 91, 0.05); }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #13ec5b; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 min-h-screen flex flex-col overflow-hidden">
+<!-- Top Navigation / Progress Bar -->
+<nav class="border-b border-primary/20 bg-background-light dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-50 p-4">
+<div class="max-w-[1600px] mx-auto flex items-center justify-between gap-8">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary/20 rounded flex items-center justify-center border border-primary/40">
+<span class="material-icons text-primary">auto_stories</span>
+</div>
+<div>
+<h1 class="font-bold text-lg leading-none tracking-tight">QUEST: TREES &amp; GRAPHS</h1>
+<p class="text-xs text-primary/70 font-medium">UNIT 3 - KCS301 DATA STRUCTURES</p>
+</div>
+</div>
+<div class="flex-1 max-w-2xl px-8">
+<div class="flex items-center justify-between mb-1.5 text-xs font-bold uppercase tracking-wider">
+<span class="text-primary glow-text">Quest Progress</span>
+<span class="text-primary/80">65% Complete</span>
+</div>
+<div class="h-3 bg-primary/10 rounded-full border border-primary/20 overflow-hidden p-0.5">
+<div class="h-full bg-primary rounded-full shadow-[0_0_10px_#13ec5b] transition-all duration-1000" style="width: 65%"></div>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex flex-col items-end">
+<span class="text-xs uppercase font-bold text-slate-400">Potential Rewards</span>
+<div class="flex items-center gap-2">
+<span class="text-primary font-bold text-xl">+450 XP</span>
+<span class="material-icons text-primary text-sm">stars</span>
+</div>
+</div>
+<div class="h-10 w-[1px] bg-primary/20"></div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="text-[10px] uppercase font-bold text-slate-400">Student Level</p>
+<p class="font-bold text-lg leading-none">LVL 14</p>
+</div>
+<img class="w-10 h-10 rounded-lg border-2 border-primary/50 object-cover" data-alt="Cyberpunk student avatar profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg1uDs1EruTIRTmDwvjcnk8q3ilc7CcyL5I5Qg5STz65auCKWa3NmPFI5RApsu4K2dPegm9eYGoS7CQMP3S_ePs5Fkn0GY_izJiILH8IwUbSM1FxApAwniVkvJhTbuyhLxgxQt6wCQpdS1y639qhMNciqsiEDcibhybPsKWQse_z-83MTc6T-dLfZO8uAcrIx5ZkIsE7OeFSjdyhcIRU4OV2gthgOvbBw-8s9KB_baMdSFghR7v17zLdUuU6nmQc9BXjiD2sLmh8XZ"/>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Grid -->
+<main class="flex-1 flex overflow-hidden p-6 gap-6 max-w-[1600px] mx-auto w-full">
+<!-- Left Panel: Cheat Sheet Content -->
+<section class="flex-1 flex flex-col gap-4 overflow-hidden">
+<div class="flex items-center justify-between mb-2">
+<h2 class="text-sm font-bold uppercase tracking-widest text-primary flex items-center gap-2">
+<span class="material-icons text-sm">description</span>
+                    Cheat Sheet Notes
+                </h2>
+<span class="bg-primary/10 text-primary text-[10px] px-2 py-1 rounded font-bold border border-primary/20">AKTU EXAM FOCUS</span>
+</div>
+<div class="flex-1 overflow-y-auto custom-scrollbar pr-4 space-y-4">
+<!-- Note Card 1 -->
+<article class="bg-white/5 dark:bg-primary/5 border border-primary/10 rounded-xl p-5 hover:border-primary/30 transition-colors">
+<div class="flex justify-between items-start mb-3">
+<h3 class="font-bold text-lg text-primary">Binary Search Trees (BST)</h3>
+<span class="flex items-center gap-1 text-[10px] font-bold bg-red-500/20 text-red-400 px-2 py-0.5 rounded border border-red-500/30">
+<span class="material-icons text-[10px]">trending_up</span> HIGH PROBABILITY
+                        </span>
+</div>
+<div class="space-y-3 text-sm leading-relaxed text-slate-400">
+<p><strong class="text-slate-200">Definition:</strong> A node-based binary tree data structure where the left subtree of a node contains only nodes with keys lesser than the node’s key.</p>
+<div class="grid grid-cols-2 gap-4 my-4">
+<div class="bg-black/20 p-3 rounded-lg border border-primary/5">
+<p class="text-xs font-bold text-primary mb-1 uppercase tracking-tighter">Time Complexity</p>
+<ul class="text-xs space-y-1">
+<li>• Search: O(log n)</li>
+<li>• Insertion: O(log n)</li>
+<li>• Deletion: O(log n)</li>
+</ul>
+</div>
+<div class="bg-black/20 p-3 rounded-lg border border-primary/5">
+<p class="text-xs font-bold text-primary mb-1 uppercase tracking-tighter">Space Complexity</p>
+<ul class="text-xs space-y-1">
+<li>• Average: O(n)</li>
+<li>• Worst: O(n)</li>
+</ul>
+</div>
+</div>
+<div class="border-l-2 border-primary/30 pl-4 py-1 italic bg-primary/5 rounded-r">
+<p class="text-primary/90 text-xs font-medium">"Pro-Tip: In AKTU exams, always draw the tree step-by-step for insertion questions to get full marks."</p>
+</div>
+</div>
+</article>
+<!-- Note Card 2 -->
+<article class="bg-white/5 dark:bg-primary/5 border border-primary/10 rounded-xl p-5 hover:border-primary/30 transition-colors">
+<div class="flex justify-between items-start mb-3">
+<h3 class="font-bold text-lg text-primary">AVL Trees (Self-Balancing)</h3>
+<span class="flex items-center gap-1 text-[10px] font-bold bg-primary/20 text-primary px-2 py-0.5 rounded border border-primary/30">
+<span class="material-icons text-[10px]">history_edu</span> UNIT ESSENTIAL
+                        </span>
+</div>
+<div class="space-y-3 text-sm leading-relaxed text-slate-400">
+<p>An AVL tree is a self-balancing Binary Search Tree where the difference between heights of left and right subtrees cannot be more than one for all nodes.</p>
+<div class="bg-black/40 rounded-lg p-4 flex items-center justify-center border border-primary/10 my-4">
+<img class="rounded opacity-60 mix-blend-screen h-32 object-contain" data-alt="Abstract visualization of a tree data structure" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCExWT0EroWM0rvoxBIsetnSEsYCSg2aLXPeDSv2Tfd1QYMYzdGYfAc6K42WUfAd_hDgZavXbV8YEo8gHLk23tFdC9o2lNVjcNnNNT5l_nkfp2eqmUcTdruW-DIu_cBmszXXlBMhqM6SBUi-qYTydhSYkgARJQ7kUaT3CwxX0Nz5wLY0CV-yr3Sy-w2Qszb6AsiwVZwPC49TeT5h8hElMJz6WEHr1hbsKi88uTdeAG9eaRjlIgeQesgV421Hto-hYXxbH-KeOjBXZSY"/>
+</div>
+<ul class="space-y-2 text-xs">
+<li class="flex items-start gap-2">
+<span class="material-icons text-primary text-[14px] mt-0.5">check_circle</span>
+<span>Balance Factor = Height(Left Subtree) - Height(Right Subtree)</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-icons text-primary text-[14px] mt-0.5">check_circle</span>
+<span>Rotations: LL, RR, LR, RL are used to re-balance.</span>
+</li>
+</ul>
+</div>
+</article>
+<!-- Note Card 3 (Placeholder for more) -->
+<article class="bg-white/5 dark:bg-primary/5 border border-primary/10 rounded-xl p-5 hover:border-primary/30 transition-colors opacity-60">
+<h3 class="font-bold text-lg text-primary/50 mb-3">Graph Representations (Adjacency Matrix vs List)</h3>
+<p class="text-sm">Click to expand and reveal notes...</p>
+</article>
+</div>
+</section>
+<!-- Right Panel: Mini-Quiz -->
+<aside class="w-[420px] flex flex-col gap-4">
+<div class="flex items-center justify-between mb-2">
+<h2 class="text-sm font-bold uppercase tracking-widest text-primary flex items-center gap-2">
+<span class="material-icons text-sm">quiz</span>
+                    Mini-Quiz Quest
+                </h2>
+<span class="text-xs text-slate-400">Question 3 of 5</span>
+</div>
+<div class="bg-white/5 dark:bg-primary/5 border border-primary/20 rounded-xl p-6 flex flex-col h-full glow-primary">
+<div class="flex-1">
+<div class="mb-6">
+<span class="text-[10px] font-bold text-primary/60 uppercase tracking-widest">Question #3</span>
+<h4 class="text-lg font-bold mt-1 text-slate-100">Which traversal technique of a BST results in a sorted order of elements?</h4>
+</div>
+<div class="space-y-3">
+<button class="w-full text-left p-4 rounded-lg border border-primary/10 bg-black/20 hover:border-primary/40 hover:bg-primary/5 transition-all group flex items-center justify-between">
+<span class="font-medium text-sm group-hover:text-primary">A. Pre-order Traversal</span>
+<span class="w-5 h-5 rounded-full border border-primary/30 flex items-center justify-center"></span>
+</button>
+<button class="w-full text-left p-4 rounded-lg border border-primary bg-primary/10 transition-all group flex items-center justify-between">
+<span class="font-medium text-sm text-primary">B. In-order Traversal</span>
+<span class="w-5 h-5 rounded-full bg-primary flex items-center justify-center">
+<span class="material-icons text-background-dark text-[12px] font-bold">check</span>
+</span>
+</button>
+<button class="w-full text-left p-4 rounded-lg border border-primary/10 bg-black/20 hover:border-primary/40 hover:bg-primary/5 transition-all group flex items-center justify-between">
+<span class="font-medium text-sm group-hover:text-primary">C. Post-order Traversal</span>
+<span class="w-5 h-5 rounded-full border border-primary/30 flex items-center justify-center"></span>
+</button>
+<button class="w-full text-left p-4 rounded-lg border border-primary/10 bg-black/20 hover:border-primary/40 hover:bg-primary/5 transition-all group flex items-center justify-between">
+<span class="font-medium text-sm group-hover:text-primary">D. Level-order Traversal</span>
+<span class="w-5 h-5 rounded-full border border-primary/30 flex items-center justify-center"></span>
+</button>
+</div>
+</div>
+<div class="mt-8 space-y-4">
+<div class="flex items-center gap-2 p-3 bg-primary/10 rounded-lg border border-primary/20">
+<span class="material-icons text-primary">bolt</span>
+<p class="text-xs text-primary font-bold">STREAK ACTIVE: x1.2 XP MULTIPLIER</p>
+</div>
+<button class="w-full bg-primary text-background-dark font-black py-4 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity uppercase tracking-tighter shadow-[0_4px_20px_rgba(19,236,91,0.4)]">
+                        Confirm &amp; Claim +50 XP
+                    </button>
+</div>
+</div>
+<!-- Quest Objectives Checklist -->
+<div class="bg-black/40 border border-primary/10 rounded-xl p-4">
+<p class="text-[10px] font-bold text-slate-400 uppercase mb-3 tracking-widest">Active Objectives</p>
+<div class="space-y-2">
+<div class="flex items-center gap-3 text-xs opacity-50">
+<span class="material-icons text-[16px] text-primary">task_alt</span>
+<span class="line-through">Scan Unit Overview</span>
+</div>
+<div class="flex items-center gap-3 text-xs">
+<span class="material-icons text-[16px] text-primary/30">radio_button_unchecked</span>
+<span>Complete Mini-Quiz (3/5)</span>
+</div>
+<div class="flex items-center gap-3 text-xs">
+<span class="material-icons text-[16px] text-primary/30">radio_button_unchecked</span>
+<span>Flip 5 Flashcards</span>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<!-- Bottom Dock Navigation -->
+<footer class="p-6">
+<div class="max-w-4xl mx-auto bg-background-light dark:bg-background-dark/90 border border-primary/20 rounded-2xl p-3 backdrop-blur-xl flex items-center justify-between shadow-2xl">
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-2 px-6 py-2 bg-primary/10 text-primary border border-primary/30 rounded-xl font-bold hover:bg-primary/20 transition-all">
+<span class="material-icons">style</span>
+                    Flashcard Toggle
+                </button>
+<div class="h-8 w-[1px] bg-primary/10 mx-2"></div>
+<button class="flex items-center gap-2 px-6 py-2 hover:bg-white/5 rounded-xl text-slate-400 font-medium transition-all group">
+<span class="material-icons group-hover:text-primary transition-colors">history_toggle_off</span>
+                    Review History
+                </button>
+</div>
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-3 px-6 py-2 bg-primary/5 border border-primary/20 rounded-xl group transition-all hover:border-primary/50" href="#">
+<div class="flex flex-col items-end">
+<span class="text-[9px] font-bold text-primary/60 uppercase">AKTU Digital Library</span>
+<span class="text-sm font-bold text-slate-200">Quantum Series Summaries</span>
+</div>
+<div class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center group-hover:bg-primary/30 transition-all">
+<span class="material-icons text-primary">library_books</span>
+</div>
+</a>
+<button class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center hover:bg-primary text-primary hover:text-background-dark transition-all border border-primary/20">
+<span class="material-icons">settings</span>
+</button>
+</div>
+</div>
+</footer>
+<!-- Location Indicator (Invisible for Map components, though not used here, follows system rule) -->
+<div class="hidden" data-location="Lucknow, India" style=""></div>
+</body></html>

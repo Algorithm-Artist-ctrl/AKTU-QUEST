@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Subject Skill Tree Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#13ec5b",
+                "background-light": "#f6f8f6",
+                "background-dark": "#102216",
+              },
+              fontFamily: {
+                "display": ["Lexend"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .grid-bg {
+            background-image: 
+                linear-gradient(to right, rgba(19, 236, 91, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(19, 236, 91, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .skill-line {
+            position: absolute;
+            background: rgba(19, 236, 91, 0.2);
+            z-index: 0;
+        }
+        .skill-line.active {
+            background: #13ec5b;
+            box-shadow: 0 0 10px rgba(19, 236, 91, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen overflow-hidden font-display">
+<div class="flex h-screen overflow-hidden">
+<!-- Sidebar: Character Profile -->
+<aside class="w-80 border-r border-primary/10 bg-background-light dark:bg-background-dark/80 backdrop-blur-md flex flex-col z-20">
+<div class="p-6 flex flex-col items-center text-center">
+<div class="relative group">
+<div class="absolute -inset-1 bg-primary rounded-full blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+<img alt="Character Avatar" class="relative w-32 h-32 rounded-full border-4 border-primary object-cover" data-alt="Digital portrait of a futuristic student coder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9Fc4KMcrzEFtWFMiPcdt3NbovB12R6auyEEd3YiP0GCbMdpBjUcgkOPkvhDxELHMrY43FIKwMyUHlAtI_OoHqINEFdSTGaNc6XMZRQKW1GVyyZFVMvo6rFQ710rYmqOYl9Kj2M0QnstYe0xaQm2SoC-tqazMeHfKgwJokcj3rLVNoVp7g_2Dz4wOqI0ketbIaWv37BQSOCSdEpal-ycp_qspC1t_nJvBFgI4Rb1dbXvDk_MIo_bC48Bb39zNKfcVMdgvlijgcPEUd"/>
+<div class="absolute -bottom-2 right-0 bg-primary text-background-dark text-xs font-bold px-3 py-1 rounded-full shadow-lg">
+                        LVL 12
+                    </div>
+</div>
+<h2 class="mt-6 text-xl font-bold tracking-tight">Aryan Sharma</h2>
+<p class="text-primary text-sm font-medium">Code Architect</p>
+<!-- XP Bar -->
+<div class="w-full mt-8">
+<div class="flex justify-between text-xs mb-2">
+<span class="text-slate-500">XP Progress</span>
+<span class="font-semibold">4,500 / 5,000</span>
+</div>
+<div class="h-2 w-full bg-primary/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full shadow-[0_0_8px_rgba(19,236,91,0.6)]" style="width: 90%"></div>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="px-6 py-4 grid grid-cols-2 gap-3">
+<div class="bg-primary/5 border border-primary/10 p-3 rounded-lg text-center">
+<span class="material-icons text-primary text-lg block mb-1">local_fire_department</span>
+<div class="text-lg font-bold">15</div>
+<div class="text-[10px] uppercase tracking-wider text-slate-500">Day Streak</div>
+</div>
+<div class="bg-primary/5 border border-primary/10 p-3 rounded-lg text-center">
+<span class="material-icons text-yellow-500 text-lg block mb-1">monetization_on</span>
+<div class="text-lg font-bold">1,200</div>
+<div class="text-[10px] uppercase tracking-wider text-slate-500">Gold Credits</div>
+</div>
+</div>
+<!-- Quests/Navigation -->
+<nav class="mt-4 px-6 space-y-2 flex-grow overflow-y-auto">
+<p class="text-[10px] uppercase font-bold text-slate-500 mb-3 tracking-widest">Active Quests</p>
+<div class="group flex items-center p-3 bg-primary/10 rounded-lg border border-primary/20 cursor-pointer hover:bg-primary/20 transition-all">
+<div class="w-8 h-8 rounded bg-primary/20 flex items-center justify-center mr-3">
+<span class="material-icons text-primary text-sm">code</span>
+</div>
+<div>
+<div class="text-xs font-bold">Data Structures</div>
+<div class="text-[10px] text-slate-400 italic">85% Complete</div>
+</div>
+</div>
+<div class="group flex items-center p-3 hover:bg-primary/5 rounded-lg border border-transparent cursor-not-allowed opacity-50 transition-all">
+<div class="w-8 h-8 rounded bg-slate-800 flex items-center justify-center mr-3">
+<span class="material-icons text-slate-500 text-sm">storage</span>
+</div>
+<div>
+<div class="text-xs font-bold">Operating Systems</div>
+<div class="text-[10px] text-slate-500">Locked - Req. Lvl 15</div>
+</div>
+</div>
+</nav>
+<div class="p-6 border-t border-primary/10">
+<button class="w-full bg-primary text-background-dark font-bold py-3 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-icons text-lg">shopping_bag</span>
+                    THE ITEM SHOP
+                </button>
+</div>
+</aside>
+<!-- Main Content Area: The Map -->
+<main class="flex-grow relative overflow-hidden grid-bg">
+<!-- Top HUD -->
+<header class="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-background-dark to-transparent flex items-center justify-between px-10 z-10">
+<div>
+<h1 class="text-2xl font-bold tracking-tight">KCS-301: Data Structures &amp; Algorithms</h1>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-xs text-slate-400 font-medium tracking-wide">AKTU B.TECH CSE • SEMESTER 3</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex -space-x-2">
+<img class="w-8 h-8 rounded-full border-2 border-background-dark object-cover" data-alt="Small profile circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHiij7qPrlCBTs9WCJSyTSz_bmoLwFscUoyo_PsCGi4w_wuXOCEh05Rmx9L70yCUqUzyepXJJRVIL1_mf_b3pDg1xA-j8UC2kIjauCqhwK2WstVtohIynOb-JONhwqp8X13LnrXm1xPE0BA_1_8HqYsHehEYMmzSebjmGYL4YOwQfGEoIPMxYcP6VYowvPIqEXg2hsL8ekBui30NT1jE7RAA-9R-kI1uwLKRW9-4TADzJM0zfjqwfhTREM3VwxJ1OAMpNiR52xACeQ"/>
+<img class="w-8 h-8 rounded-full border-2 border-background-dark object-cover" data-alt="Small profile circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOzKqAMWzo9e64LOVYHOGlNxMM8GNxPEiMZFCioTj8IleGFx-FeXTJcxinLCkGmna5xw8yzCCb9yVzMT2iK7tKKKkdPHahBdHpWbRMh8IcYZCE_myy3GLxouI1WA8Scgh5_IkZGHt6eZIdD6Fbo5hsC0ZjCUG5SPMvdwj8Pjbd3VOwL7VowzerDMtz3VwHPaf8QBIw5cGwioCQ58H3xzudHjISDM6iXHz_rt4QhCsLXcjaX27wUH9F6YHUrmNIti6NhAVi-sEwDAon"/>
+<div class="w-8 h-8 rounded-full border-2 border-background-dark bg-slate-800 flex items-center justify-center text-[10px] font-bold">+14</div>
+</div>
+<span class="text-xs text-slate-400 mr-4">Questing Now</span>
+<button class="bg-background-dark border border-primary/30 p-2 rounded-lg hover:bg-primary/10 transition-colors">
+<span class="material-icons text-primary">search</span>
+</button>
+<button class="bg-background-dark border border-primary/30 p-2 rounded-lg hover:bg-primary/10 transition-colors">
+<span class="material-icons text-primary">settings</span>
+</button>
+</div>
+</header>
+<!-- Skill Tree Canvas -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="relative w-[1200px] h-[800px]">
+<!-- SVG Connections (Paths) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none opacity-40">
+<path class="opacity-100" d="M 100 400 L 300 300" fill="none" stroke="#13ec5b" stroke-width="3"></path>
+<path class="opacity-100" d="M 100 400 L 300 500" fill="none" stroke="#13ec5b" stroke-width="3"></path>
+<path class="opacity-100" d="M 300 300 L 550 200" fill="none" stroke="#13ec5b" stroke-width="3"></path>
+<path class="opacity-40" d="M 300 300 L 550 350" fill="none" stroke="#13ec5b" stroke-width="3"></path>
+<path d="M 300 500 L 550 500" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3"></path>
+<path d="M 550 200 L 800 200" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3"></path>
+</svg>
+<!-- Root Node: Unit 1 -->
+<div class="absolute left-[50px] top-[350px] group">
+<div class="w-24 h-24 relative flex items-center justify-center">
+<div class="absolute inset-0 bg-primary/20 rounded-xl rotate-45 animate-pulse border-2 border-primary"></div>
+<div class="z-10 bg-background-dark rounded-full p-4 border border-primary">
+<span class="material-icons text-primary text-3xl">home</span>
+</div>
+<div class="absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap text-center">
+<div class="font-bold text-sm">Unit 1: Basics</div>
+<div class="text-[10px] text-primary">MASTERED</div>
+</div>
+</div>
+</div>
+<!-- Unit 2: Linear Structures (Active) -->
+<div class="absolute left-[250px] top-[250px] group">
+<div class="w-24 h-24 relative flex items-center justify-center cursor-pointer">
+<div class="absolute inset-0 bg-primary/10 rounded-xl rotate-45 border border-primary group-hover:bg-primary/20 transition-all"></div>
+<div class="z-10 bg-background-dark rounded-full p-4 border border-primary">
+<span class="material-icons text-primary text-3xl">list</span>
+</div>
+<!-- Completion Ring -->
+<svg class="absolute inset-0 w-24 h-24 -rotate-90">
+<circle class="text-primary/10" cx="48" cy="48" fill="transparent" r="44" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-primary" cx="48" cy="48" fill="transparent" r="44" stroke="currentColor" stroke-dasharray="276" stroke-dashoffset="41" stroke-width="4"></circle>
+</svg>
+<div class="absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap text-center">
+<div class="font-bold text-sm">Unit 2: Lists</div>
+<div class="text-[10px] text-primary font-bold">85% COMPLETE</div>
+</div>
+<!-- Tooltip (Hover) -->
+<div class="absolute left-1/2 -translate-x-1/2 bottom-full mb-6 w-56 opacity-0 group-hover:opacity-100 transition-opacity z-30 pointer-events-none group-hover:pointer-events-auto">
+<div class="bg-background-dark border border-primary/30 rounded-xl p-4 shadow-2xl">
+<h4 class="text-primary text-xs font-bold uppercase mb-2">Unit 2 Quests</h4>
+<ul class="space-y-2 mb-4">
+<li class="flex items-center text-[11px] gap-2">
+<span class="material-icons text-primary text-[14px]">check_circle</span>
+                                            Arrays &amp; Addressing
+                                        </li>
+<li class="flex items-center text-[11px] gap-2">
+<span class="material-icons text-primary text-[14px]">check_circle</span>
+                                            Singly Linked Lists
+                                        </li>
+<li class="flex items-center text-[11px] gap-2">
+<span class="material-icons text-slate-600 text-[14px]">circle</span>
+                                            Circular Lists (Next)
+                                        </li>
+</ul>
+<button class="w-full bg-primary text-background-dark text-[10px] font-bold py-2 rounded-md">CONTINUE QUEST</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Unit 3: Stacks & Queues (Active) -->
+<div class="absolute left-[250px] top-[450px] group">
+<div class="w-24 h-24 relative flex items-center justify-center cursor-pointer">
+<div class="absolute inset-0 bg-primary/10 rounded-xl rotate-45 border border-primary group-hover:bg-primary/20 transition-all"></div>
+<div class="z-10 bg-background-dark rounded-full p-4 border border-primary">
+<span class="material-icons text-primary text-3xl">layers</span>
+</div>
+<svg class="absolute inset-0 w-24 h-24 -rotate-90">
+<circle class="text-primary/10" cx="48" cy="48" fill="transparent" r="44" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-primary" cx="48" cy="48" fill="transparent" r="44" stroke="currentColor" stroke-dasharray="276" stroke-dashoffset="200" stroke-width="4"></circle>
+</svg>
+<div class="absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap text-center">
+<div class="font-bold text-sm">Unit 3: Stacks</div>
+<div class="text-[10px] text-primary/70 font-bold">25% COMPLETE</div>
+</div>
+</div>
+</div>
+<!-- Unit 4: Trees (Unlocked) -->
+<div class="absolute left-[500px] top-[150px] group">
+<div class="w-24 h-24 relative flex items-center justify-center cursor-pointer opacity-70 group-hover:opacity-100 transition-opacity">
+<div class="absolute inset-0 bg-primary/5 rounded-xl rotate-45 border border-primary/30"></div>
+<div class="z-10 bg-background-dark rounded-full p-4 border border-primary/30">
+<span class="material-icons text-primary text-3xl">account_tree</span>
+</div>
+<div class="absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap text-center">
+<div class="font-bold text-sm">Unit 4: Trees</div>
+<div class="text-[10px] text-slate-500">UNLOCKED</div>
+</div>
+</div>
+</div>
+<!-- Unit 5: Graphs (Locked) -->
+<div class="absolute left-[500px] top-[450px] group grayscale">
+<div class="w-24 h-24 relative flex items-center justify-center cursor-not-allowed">
+<div class="absolute inset-0 bg-white/5 rounded-xl rotate-45 border border-white/10"></div>
+<div class="z-10 bg-background-dark rounded-full p-4 border border-white/10">
+<span class="material-icons text-slate-500 text-3xl">lock</span>
+</div>
+<div class="absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap text-center opacity-40">
+<div class="font-bold text-sm">Unit 5: Graphs</div>
+<div class="text-[10px] text-slate-500">REQUIRE LVL 15</div>
+</div>
+</div>
+</div>
+<!-- Unit 6: Final Boss - Sorting (Ultimate) -->
+<div class="absolute left-[750px] top-[150px] group grayscale">
+<div class="w-32 h-32 relative flex items-center justify-center cursor-not-allowed">
+<div class="absolute inset-0 bg-white/5 rounded-full border-4 border-dashed border-white/10 animate-[spin_10s_linear_infinite]"></div>
+<div class="z-10 bg-background-dark rounded-full p-6 border border-white/10">
+<span class="material-icons text-slate-600 text-4xl">military_tech</span>
+</div>
+<div class="absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap text-center opacity-30">
+<div class="font-bold text-sm uppercase tracking-tighter">Ultimate: Sorting</div>
+<div class="text-[10px] text-slate-500">BOSS BATTLE LOCKED</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mini Map Overlay -->
+<div class="absolute bottom-8 right-8 w-48 h-32 bg-background-dark/80 border border-primary/20 rounded-xl backdrop-blur-sm p-2 overflow-hidden">
+<div class="relative w-full h-full opacity-50">
+<div class="absolute top-1/2 left-4 w-4 h-4 bg-primary rounded-full blur-[2px]"></div>
+<div class="absolute top-1/4 left-1/2 w-4 h-4 bg-primary/40 rounded-full"></div>
+<div class="absolute bottom-1/4 left-1/2 w-4 h-4 bg-primary/40 rounded-full"></div>
+<div class="absolute top-1/4 left-3/4 w-4 h-4 bg-slate-700 rounded-full"></div>
+<!-- Viewport indicator -->
+<div class="absolute top-0 left-0 w-24 h-24 border border-primary ring-2 ring-primary/20 rounded-lg translate-x-1 translate-y-1"></div>
+</div>
+<div class="absolute bottom-1 right-2 text-[8px] text-slate-500 font-bold uppercase tracking-widest">MAP SENSOR</div>
+</div>
+<!-- Legend -->
+<div class="absolute bottom-8 left-8 flex gap-6 text-[10px] font-bold tracking-widest uppercase">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-slate-400">Completed</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full border border-primary"></span>
+<span class="text-slate-400">Current</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-slate-700"></span>
+<span class="text-slate-400">Locked</span>
+</div>
+</div>
+</main>
+</div>
+</body></html>

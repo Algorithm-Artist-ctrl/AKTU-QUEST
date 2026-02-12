@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AKTU Quest | Level Up Your Education</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(19, 236, 91, 0.4);
+        }
+        .glass-panel {
+            background: rgba(16, 34, 22, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(19, 236, 91, 0.1);
+        }
+        .text-neon {
+            text-shadow: 0 0 10px rgba(19, 236, 91, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen selection:bg-primary/30">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 glass-panel border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 bg-primary rounded flex items-center justify-center">
+<span class="material-icons text-background-dark font-bold">sports_esports</span>
+</div>
+<span class="text-2xl font-extrabold tracking-tighter text-primary italic">AKTU<span class="text-white">QUEST</span></span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-medium uppercase text-sm tracking-widest">
+<a class="text-primary hover:text-primary/80 transition-colors" href="#">Campaigns</a>
+<a class="hover:text-primary transition-colors" href="#">Skill Trees</a>
+<a class="hover:text-primary transition-colors" href="#">Leaderboards</a>
+<a class="hover:text-primary transition-colors" href="#">Loot Shop</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-5 py-2 rounded-lg border border-primary/50 text-primary font-semibold hover:bg-primary/10 transition-all uppercase text-xs tracking-widest">Login</button>
+<button class="px-5 py-2 bg-primary rounded-lg text-background-dark font-bold hover:scale-105 transition-all shadow-lg shadow-primary/20 uppercase text-xs tracking-widest">Join Guild</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark via-background-dark/80 to-transparent z-10"></div>
+<img alt="Gaming setup background" class="w-full h-full object-cover opacity-30" data-alt="Abstract green digital circuit board pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR8DzZIunOE5ccbT5mkvGJVdcb50AResr0R_-qn9UuEaIYZgQsSdWhC7aaGmDo3aQ4Lqtj9JAufLCxAbPjK3DrOKWFA18aEPNuvs8_51oFAe0hJgYtHpoPqelgXmtSe89iRDWiKZXfLqOevV4fVCm_26U-6TkUg7aYnL5CSvJGk3LA9FNPXDagmAHl6HyRh0HuVkotXYuvDNqlkZpRDTJBI2bhCkPYH1S3nyWUC9-kzn2NpUemuav_1-v9Qmco0uUg-qGC7u-M8p6d"/>
+</div>
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-20">
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                        Season 1: The Semester Awakening
+                    </div>
+<h1 class="text-6xl lg:text-8xl font-black leading-tight tracking-tight uppercase">
+                        Master Your <span class="text-primary text-neon italic">Degree.</span><br/>
+                        Conquer the <span class="text-white italic">Syllabus.</span>
+</h1>
+<p class="text-lg text-slate-400 max-w-xl font-light leading-relaxed">
+                        The ultimate RPG-style learning platform for AKTU university students. Turn your exams into boss fights, your subjects into skill trees, and your hard work into legendary loot.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-10 py-5 bg-primary rounded-xl text-background-dark text-xl font-black uppercase tracking-tighter glow-hover transition-all flex items-center gap-3">
+                            Start Your Quest
+                            <span class="material-icons">bolt</span>
+</button>
+<button class="px-10 py-5 bg-white/5 border border-white/10 rounded-xl text-white text-xl font-bold uppercase tracking-tighter hover:bg-white/10 transition-all">
+                            View Roadmap
+                        </button>
+</div>
+</div>
+<!-- Side Leaderboard Snippet -->
+<div class="lg:col-span-5">
+<div class="glass-panel p-6 rounded-2xl border-primary/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-icons text-8xl">leaderboard</span>
+</div>
+<h3 class="text-xl font-black uppercase mb-6 flex items-center gap-2">
+<span class="material-icons text-primary">military_tech</span>
+                            Top Questers of the Week
+                        </h3>
+<div class="space-y-4">
+<!-- User 1 -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-white/5 border border-white/5 hover:border-primary/30 transition-all group">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="User Avatar" class="w-12 h-12 rounded-lg border-2 border-primary object-cover" data-alt="Digital avatar of a gaming student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrt3eW-F_TTRyFS_RdHpnNJDlVHfDK6b36j1FfzymCWGGItX_-nTIy1beM4EkQ3NjLCcO8ClsUabxiOrYvOHIghND-Zje4XvIZyPwy50bP3ya5AiNvTkagrjFGA_Ps6eO2zDL4YNUDaZB80VYidHxdUxWTKm3ZC8qxatHQfX_6O2cltziOvL_LX7buC6GtvGvxNIGKo80hNyoPJzbgiL7373w8fYjp2ruGVoNnQjxsVATOcZpQu5qLdTlnclFRydmUHTyjgj1dg6rt"/>
+<div class="absolute -bottom-1 -right-1 bg-primary text-background-dark text-[10px] font-black px-1 rounded">LVL 42</div>
+</div>
+<div>
+<h4 class="font-bold text-white group-hover:text-primary transition-colors">Aryan_CSE</h4>
+<p class="text-xs text-slate-500 uppercase font-bold tracking-widest">Syllabus Legend</p>
+</div>
+</div>
+<div class="text-right">
+<div class="text-primary font-black">12,450 XP</div>
+<div class="text-[10px] text-slate-500 uppercase">34 Streaks</div>
+</div>
+</div>
+<!-- User 2 -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-white/5 border border-white/5 hover:border-primary/30 transition-all group">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="User Avatar" class="w-12 h-12 rounded-lg border-2 border-white/20 object-cover" data-alt="Digital avatar of a female gamer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfsHFbBw1O9lwkcWCAWOT-0fre6sCLGXqdBpxSpn22cjLSeCwajUFJgRoilTzVaVHZTG-AUlBcGO3bkC5uIuD-yKItBAQL7crZaC0I-Dc9JICOgjey_6xYNuLIvtCqimt9N-Jnbrp3hkUo70u4YPQ9Z_W8tLy5bqKD_wBClOQbAyz8MEm1l9LWR4nxS23HL2pgqG10M3FmMqqUoqdO2-f8tDPZUzT2ZwayFpo8YMqobSd7tZkj-e4l2MzTk6Waxuym0vF3UXZvfy_x"/>
+<div class="absolute -bottom-1 -right-1 bg-slate-700 text-white text-[10px] font-black px-1 rounded">LVL 38</div>
+</div>
+<div>
+<h4 class="font-bold text-white group-hover:text-primary transition-colors">Priya_ECE</h4>
+<p class="text-xs text-slate-500 uppercase font-bold tracking-widest">Signal Ranger</p>
+</div>
+</div>
+<div class="text-right">
+<div class="text-white font-black">10,820 XP</div>
+<div class="text-[10px] text-slate-500 uppercase">12 Streaks</div>
+</div>
+</div>
+<!-- User 3 -->
+<div class="flex items-center justify-between p-3 rounded-lg bg-white/5 border border-white/5 hover:border-primary/30 transition-all group">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="User Avatar" class="w-12 h-12 rounded-lg border-2 border-white/20 object-cover" data-alt="Modern profile photo for a male student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3hOU_ZsObmarWOLIsZTEeLy7fUeM9vtNquo_gYbXIbIC5evS1T8UXLNUzRvwWYX1VVTtDe62RhrXns7cxEHHj8YDAgtEkc7Vm2sL0dmJwYvitNO-dKC4FuFWyNrTvIxhk1FXKy9uYM6UIo2Av2kQnltMWsypBj343QE_tXs3hkz0csvomiG4ZrbSiaxcjKrdcesxn9EpCFpaGCZ-8Ll8DNE1edZFXxvPb1FzPBZBbfIxM9PowZwTUGRPCz8XAiSqp_6XXcTF3sQZy"/>
+<div class="absolute -bottom-1 -right-1 bg-slate-700 text-white text-[10px] font-black px-1 rounded">LVL 35</div>
+</div>
+<div>
+<h4 class="font-bold text-white group-hover:text-primary transition-colors">Vikram_ME</h4>
+<p class="text-xs text-slate-500 uppercase font-bold tracking-widest">Gear Warrior</p>
+</div>
+</div>
+<div class="text-right">
+<div class="text-white font-black">9,140 XP</div>
+<div class="text-[10px] text-slate-500 uppercase">07 Streaks</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-3 text-sm font-bold uppercase tracking-widest text-slate-400 hover:text-primary transition-colors border-t border-white/10 pt-4">View All Players</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Branch Class Selection -->
+<section class="py-24 bg-white/5 relative">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-black uppercase tracking-tight mb-4">Choose Your <span class="text-primary italic">Class</span></h2>
+<p class="text-slate-400 max-w-2xl mx-auto">Your engineering branch defines your base stats, your skill tree evolution, and the special abilities you'll unlock as you level up.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Class 1: CSE -->
+<div class="group relative p-8 rounded-2xl glass-panel border-primary/10 hover:border-primary/50 transition-all duration-500">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 w-16 h-16 bg-primary rounded-xl flex items-center justify-center rotate-3 group-hover:rotate-12 transition-transform shadow-lg shadow-primary/20">
+<span class="material-icons text-background-dark text-3xl font-bold">code</span>
+</div>
+<div class="mt-8 text-center space-y-4">
+<h3 class="text-2xl font-black uppercase text-white group-hover:text-primary">Cyber Sorcerer</h3>
+<p class="text-xs font-bold text-primary tracking-widest uppercase mb-4">Computer Science (CSE)</p>
+<div class="flex justify-center gap-1 mb-6">
+<div class="h-1 w-8 bg-primary"></div>
+<div class="h-1 w-8 bg-primary"></div>
+<div class="h-1 w-8 bg-primary"></div>
+<div class="h-1 w-8 bg-primary/20"></div>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">Master the arts of logic and digital architecture. Weave complex algorithms into powerful software artifacts.</p>
+<div class="pt-6 grid grid-cols-2 gap-4 text-[10px] font-bold tracking-widest uppercase">
+<div class="bg-background-dark/50 p-2 rounded">INT + 25</div>
+<div class="bg-background-dark/50 p-2 rounded">AGI + 10</div>
+</div>
+</div>
+</div>
+<!-- Class 2: ME -->
+<div class="group relative p-8 rounded-2xl glass-panel border-white/10 hover:border-primary/50 transition-all duration-500">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 w-16 h-16 bg-slate-700 rounded-xl flex items-center justify-center -rotate-3 group-hover:rotate-12 group-hover:bg-primary transition-all shadow-lg">
+<span class="material-icons text-white group-hover:text-background-dark text-3xl font-bold">settings</span>
+</div>
+<div class="mt-8 text-center space-y-4">
+<h3 class="text-2xl font-black uppercase text-white group-hover:text-primary transition-colors">Gear Warrior</h3>
+<p class="text-xs font-bold text-slate-500 group-hover:text-primary tracking-widest uppercase mb-4 transition-colors">Mechanical (ME)</p>
+<div class="flex justify-center gap-1 mb-6">
+<div class="h-1 w-8 bg-primary"></div>
+<div class="h-1 w-8 bg-primary"></div>
+<div class="h-1 w-8 bg-primary/20"></div>
+<div class="h-1 w-8 bg-primary/20"></div>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">Forge the physical world with thermodynamics and design. Build the machines that power civilizations.</p>
+<div class="pt-6 grid grid-cols-2 gap-4 text-[10px] font-bold tracking-widest uppercase">
+<div class="bg-background-dark/50 p-2 rounded">STR + 20</div>
+<div class="bg-background-dark/50 p-2 rounded">END + 15</div>
+</div>
+</div>
+</div>
+<!-- Class 3: ECE -->
+<div class="group relative p-8 rounded-2xl glass-panel border-white/10 hover:border-primary/50 transition-all duration-500">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 w-16 h-16 bg-slate-700 rounded-xl flex items-center justify-center rotate-6 group-hover:rotate-12 group-hover:bg-primary transition-all shadow-lg">
+<span class="material-icons text-white group-hover:text-background-dark text-3xl font-bold">sensors</span>
+</div>
+<div class="mt-8 text-center space-y-4">
+<h3 class="text-2xl font-black uppercase text-white group-hover:text-primary transition-colors">Signal Ranger</h3>
+<p class="text-xs font-bold text-slate-500 group-hover:text-primary tracking-widest uppercase mb-4 transition-colors">Electronics (ECE)</p>
+<div class="flex justify-center gap-1 mb-6">
+<div class="h-1 w-8 bg-primary"></div>
+<div class="h-1 w-8 bg-primary"></div>
+<div class="h-1 w-8 bg-primary"></div>
+<div class="h-1 w-8 bg-primary/20"></div>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">Control the waves and digital realms. Master communication across vast distances and miniature chips.</p>
+<div class="pt-6 grid grid-cols-2 gap-4 text-[10px] font-bold tracking-widest uppercase">
+<div class="bg-background-dark/50 p-2 rounded">PER + 18</div>
+<div class="bg-background-dark/50 p-2 rounded">INT + 12</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- XP System & Progression -->
+<section class="py-24 relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="space-y-10">
+<div>
+<h2 class="text-4xl font-black uppercase tracking-tight mb-4">The <span class="text-primary">Progression</span> Engine</h2>
+<p class="text-slate-400 leading-relaxed">Every lecture attended, every assignment submitted, and every pyq solved earns you Experience Points (XP). Level up to unlock legendary internships and premium quest rewards.</p>
+</div>
+<div class="space-y-6">
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 shrink-0 rounded bg-primary/20 flex items-center justify-center">
+<span class="material-icons text-primary">auto_awesome</span>
+</div>
+<div>
+<h4 class="text-xl font-bold uppercase text-white">Daily Commits</h4>
+<p class="text-slate-400 text-sm">Log your study hours daily to maintain your "Knowledge Streak" and earn multiplier bonuses.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 shrink-0 rounded bg-primary/20 flex items-center justify-center">
+<span class="material-icons text-primary">military_tech</span>
+</div>
+<div>
+<h4 class="text-xl font-bold uppercase text-white">Mid-Term Bosses</h4>
+<p class="text-slate-400 text-sm">Major exams are framed as Epic Boss Fights. Defeating them grants massive loot drops and skill point unlocks.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 shrink-0 rounded bg-primary/20 flex items-center justify-center">
+<span class="material-icons text-primary">inventory_2</span>
+</div>
+<div>
+<h4 class="text-xl font-bold uppercase text-white">Legendary Notes</h4>
+<p class="text-slate-400 text-sm">Trade and unlock premium AKTU notes curated by High-Level Alumni and Top Rankers.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square bg-primary/5 rounded-full absolute -top-10 -right-10 blur-3xl w-80 h-80"></div>
+<div class="relative glass-panel rounded-3xl p-8 border-primary/30 overflow-hidden group">
+<!-- Progress Bar Visual -->
+<div class="space-y-8">
+<div class="flex justify-between items-end">
+<div>
+<p class="text-xs font-black text-slate-500 uppercase tracking-widest mb-1">Current Progress</p>
+<h3 class="text-3xl font-black text-white">Semester 5: <span class="text-primary">65%</span></h3>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-1">Next Level</p>
+<p class="text-lg font-bold text-white">Graduate</p>
+</div>
+</div>
+<div class="h-6 w-full bg-white/5 rounded-full overflow-hidden border border-white/10 p-1">
+<div class="h-full bg-primary rounded-full w-[65%] shadow-[0_0_15px_rgba(19,236,91,0.5)]"></div>
+</div>
+<div class="grid grid-cols-3 gap-4">
+<div class="bg-background-dark p-4 rounded-xl border border-white/5 text-center">
+<p class="text-[10px] text-slate-500 font-bold uppercase mb-1">Quests Done</p>
+<p class="text-2xl font-black text-white">124</p>
+</div>
+<div class="bg-background-dark p-4 rounded-xl border border-white/5 text-center">
+<p class="text-[10px] text-slate-500 font-bold uppercase mb-1">Bosses Slain</p>
+<p class="text-2xl font-black text-white">08</p>
+</div>
+<div class="bg-background-dark p-4 rounded-xl border border-white/5 text-center">
+<p class="text-[10px] text-slate-500 font-bold uppercase mb-1">Rank</p>
+<p class="text-2xl font-black text-primary">#42</p>
+</div>
+</div>
+<div class="p-4 bg-primary/10 rounded-xl border border-primary/20">
+<div class="flex items-center gap-3">
+<span class="material-icons text-primary">notifications_active</span>
+<p class="text-xs text-primary font-bold">NEW QUEST DETECTED: Engineering Math IV Quiz in 2 days!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Footer -->
+<section class="py-20 bg-primary/10 border-t border-primary/20">
+<div class="max-w-4xl mx-auto text-center px-6">
+<h2 class="text-4xl md:text-5xl font-black uppercase tracking-tighter mb-6 leading-none">Ready to Begin Your <span class="italic text-primary">Academic Odyssey?</span></h2>
+<p class="text-lg text-slate-400 mb-10">Join 50,000+ AKTU students who have already turned their study routine into an adventure.</p>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<input class="px-6 py-4 rounded-xl bg-background-dark border border-white/10 focus:border-primary focus:ring-1 focus:ring-primary outline-none text-white md:w-80" placeholder="Enter your college email" type="email"/>
+<button class="px-8 py-4 bg-primary text-background-dark font-black rounded-xl uppercase tracking-widest hover:scale-105 transition-transform">Create Character</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-background-dark py-12 border-t border-white/5">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded flex items-center justify-center">
+<span class="material-icons text-background-dark text-sm font-bold">sports_esports</span>
+</div>
+<span class="text-xl font-extrabold tracking-tighter text-primary italic">AKTU<span class="text-white">QUEST</span></span>
+</div>
+<div class="flex gap-10 text-xs font-bold uppercase tracking-widest text-slate-500">
+<a class="hover:text-primary transition-colors" href="#">Terms of Play</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy Scrolls</a>
+<a class="hover:text-primary transition-colors" href="#">Bug Bounty</a>
+<a class="hover:text-primary transition-colors" href="#">Community Guild</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded bg-white/5 flex items-center justify-center hover:bg-primary/20 hover:text-primary transition-all" href="#">
+<span class="material-icons text-xl">discord</span>
+</a>
+<a class="w-10 h-10 rounded bg-white/5 flex items-center justify-center hover:bg-primary/20 hover:text-primary transition-all" href="#">
+<span class="material-icons text-xl">alternate_email</span>
+</a>
+</div>
+</div>
+<div class="mt-12 text-center text-slate-600 text-[10px] uppercase tracking-[0.2em]">
+                © 2024 AKTU Quest. Developed for the Engineering Guild. No mana was harmed in the making.
+            </div>
+</div>
+</footer>
+</body></html>
